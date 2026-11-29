@@ -3,7 +3,7 @@
     "site": "La Arena",
     "url": "https://www.laarena.com.ar/deportes/la-autocritica-de-colapinto-tras-chocar-con-gasly-fue-un-error-grande-y-grave-202692611430",
     "title": "La autocrítica de Colapinto tras chocar con Gasly: “Fue un error grande y grave”",
-    "attempts": 12
+    "attempts": 13
   },
   {
     "site": "La Arena",
@@ -57182,6 +57182,48 @@
   {
     "site": "Radio Kermes",
     "url": "https://www.radiokermes.com/noticias/32414-entregaron-creditos-en-pico",
+    "title": null,
+    "attempts": 0
+  },
+  {
+    "site": "Info Pico",
+    "url": "https://www.infopico.com/2026/11/29/fuerte-choque-entre-un-auto-y-una-moto-en-calles-24-y-107-un-motociclista-hospitalizado/",
+    "title": "Fuerte choque entre un auto y una moto en calles 24 y 107: un motociclista hospitalizado",
+    "attempts": 0
+  },
+  {
+    "site": "LetraP",
+    "url": "https://www.letrap.com.ar/politica/bocetos-electorales-alrededor-carolina-losada-y-unidos-n5428592",
+    "title": null,
+    "attempts": 0
+  },
+  {
+    "site": "LetraP",
+    "url": "https://www.letrap.com.ar/politica/el-mapa-calor-martin-llaryora-rumbo-2027-n5428591",
+    "title": null,
+    "attempts": 0
+  },
+  {
+    "site": "LetraP",
+    "url": "https://www.letrap.com.ar/politica/la-pampa-boton-muestra-la-libertad-avanza-apura-su-construccion-territorios-hostiles-n5428590",
+    "title": null,
+    "attempts": 0
+  },
+  {
+    "site": "LetraP",
+    "url": "https://www.letrap.com.ar/politica/sergio-massa-y-gustavo-saenz-una-vieja-sociedad-el-freezer-que-caminan-separados-rumbo-2027-n5428596",
+    "title": null,
+    "attempts": 0
+  },
+  {
+    "site": "El Diario de La Pampa",
+    "url": "https://www.eldiariodelapampa.com.ar/deportes/83825/adema-perjudicada-por-un-escandaloso-fallo",
+    "title": null,
+    "attempts": 0
+  },
+  {
+    "site": "Radio Kermes",
+    "url": "https://www.radiokermes.com/opinion/32415-la-ucr-mas-furgon-de-cola-que-nunca",
     "title": null,
     "attempts": 0
   }
