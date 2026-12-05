@@ -3,7 +3,7 @@
     "site": "El Diario de La Pampa",
     "url": "https://www.eldiariodelapampa.com.ar/deportes/80807/la-autocritica-de-colapinto-tras-chocar-con-gasly--fue-un-error-grande-y-grave",
     "title": "Autocr&iacute;tica y sanci&oacute;n para el GP de Bar&eacute;in",
-    "attempts": 4
+    "attempts": 5
   },
   {
     "site": "El Diario de La Pampa",
@@ -59798,6 +59798,84 @@
   {
     "site": "Radio Kermes",
     "url": "https://www.radiokermes.com/opinion/32487-industria-comercio-y-empleo",
+    "title": null,
+    "attempts": 0
+  },
+  {
+    "site": "Pampa Diario",
+    "url": "https://www.pampadiario.com/single-post.php?id=83876",
+    "title": null,
+    "attempts": 0
+  },
+  {
+    "site": "Info Pico",
+    "url": "https://www.infopico.com/2026/12/04/dorila-vivio-el-cierre-de-los-talleres-culturales-y-el-programa-pro-vida-2026/",
+    "title": "Dorila vivió el cierre de los Talleres Culturales y el Programa Pro Vida 2026",
+    "attempts": 0
+  },
+  {
+    "site": "Info Pico",
+    "url": "https://www.infopico.com/2026/12/04/general-pico-informo-como-funcionaran-los-servicios-durante-el-fin-de-semana-largo/",
+    "title": "General Pico informó cómo funcionarán los servicios durante el fin de semana largo",
+    "attempts": 0
+  },
+  {
+    "site": "Info Pico",
+    "url": "https://www.infopico.com/2026/12/04/un-padre-y-su-hijo-de-5-anos-fueron-hospitalizados-tras-un-choque-entre-motos-en-general-pico/",
+    "title": "Un padre y su hijo de 5 años fueron hospitalizados tras un choque entre motos en General Pico",
+    "attempts": 0
+  },
+  {
+    "site": "LetraP",
+    "url": "https://www.letrap.com.ar/congreso/javier-milei-envio-el-tratado-eeuu-junto-otras-reformas-que-pide-trump-y-la-ucr-demoro-el-acuerdo-n5428770",
+    "title": null,
+    "attempts": 0
+  },
+  {
+    "site": "LetraP",
+    "url": "https://www.letrap.com.ar/politica/la-pelicula-mauricio-macri-y-el-pro-dos-fuegos-la-ciudad-buenos-aires-n5428754",
+    "title": null,
+    "attempts": 0
+  },
+  {
+    "site": "LetraP",
+    "url": "https://www.letrap.com.ar/politica/legislatura-portena-la-reforma-fallida-del-ivc-tenso-el-fino-equilibrio-el-pro-y-lla-n5428766",
+    "title": null,
+    "attempts": 0
+  },
+  {
+    "site": "LetraP",
+    "url": "https://www.letrap.com.ar/sin-sorpresas-neuquen-el-frente-izquierda-fue-la-unica-alianza-registrada-la-justicia-n5428769",
+    "title": null,
+    "attempts": 0
+  },
+  {
+    "site": "El Diario de La Pampa",
+    "url": "https://www.eldiariodelapampa.com.ar/la-pampa/84104/aguilar-cuestiono-la-interna-del-pj-y-advirtio-que-los-municipios-siguen-sin-recibir-los-recursos-del-petroleo",
+    "title": null,
+    "attempts": 0
+  },
+  {
+    "site": "El Diario de La Pampa",
+    "url": "https://www.eldiariodelapampa.com.ar/pais/84103/creditos-hipotecarios--el-gobierno-lanzo-una-nueva-licitacion-y-amplio-los-fondos-de-la-anses",
+    "title": null,
+    "attempts": 0
+  },
+  {
+    "site": "Plan B Noticias",
+    "url": "https://www.planbnoticias.com.ar/index.php/2026/12/04/el-tribunal-de-cuentas-pampeano-alcanzo-reconocimiento-internacional/",
+    "title": "El Tribunal de Cuentas pampeano alcanzó reconocimiento internacional",
+    "attempts": 0
+  },
+  {
+    "site": "Plan B Noticias",
+    "url": "https://www.planbnoticias.com.ar/index.php/2026/12/04/reconocieron-los-mejores-promedios-de-la-formacion-policial/",
+    "title": "Reconocieron a los mejores promedios de la formación policial",
+    "attempts": 0
+  },
+  {
+    "site": "Diario Textual",
+    "url": "https://diariotextual.com/inicio/index.php/2026/12/04/prohiben-hacer-fuego-en-el-parque-nacional-lihue-calel-durante-toda-la-temporada-de-verano/",
     "title": null,
     "attempts": 0
   }
