@@ -3,7 +3,7 @@
     "site": "El Diario de La Pampa",
     "url": "https://www.eldiariodelapampa.com.ar/deportes/80807/la-autocritica-de-colapinto-tras-chocar-con-gasly--fue-un-error-grande-y-grave",
     "title": "Autocr&iacute;tica y sanci&oacute;n para el GP de Bar&eacute;in",
-    "attempts": 6
+    "attempts": 7
   },
   {
     "site": "El Diario de La Pampa",
@@ -60182,6 +60182,282 @@
   {
     "site": "Diario Textual",
     "url": "https://diariotextual.com/inicio/index.php/2026/12/05/jugueterias-frenan-aumentos-y-apuestan-a-ofertas-para-salvar-la-navidad/",
+    "title": null,
+    "attempts": 0
+  },
+  {
+    "site": "Pampa Diario",
+    "url": "https://www.pampadiario.com/single-post.php?id=83609",
+    "title": null,
+    "attempts": 0
+  },
+  {
+    "site": "Pampa Diario",
+    "url": "https://www.pampadiario.com/single-post.php?id=83848",
+    "title": null,
+    "attempts": 0
+  },
+  {
+    "site": "Pampa Diario",
+    "url": "https://www.pampadiario.com/single-post.php?id=83851",
+    "title": null,
+    "attempts": 0
+  },
+  {
+    "site": "Pampa Diario",
+    "url": "https://www.pampadiario.com/single-post.php?id=83882",
+    "title": null,
+    "attempts": 0
+  },
+  {
+    "site": "Pampa Diario",
+    "url": "https://www.pampadiario.com/single-post.php?id=83883",
+    "title": null,
+    "attempts": 0
+  },
+  {
+    "site": "Pampa Diario",
+    "url": "https://www.pampadiario.com/single-post.php?id=83885",
+    "title": null,
+    "attempts": 0
+  },
+  {
+    "site": "Pampa Diario",
+    "url": "https://www.pampadiario.com/single-post.php?id=83886",
+    "title": null,
+    "attempts": 0
+  },
+  {
+    "site": "Pampa Diario",
+    "url": "https://www.pampadiario.com/single-post.php?id=83888",
+    "title": null,
+    "attempts": 0
+  },
+  {
+    "site": "Info Pico",
+    "url": "https://www.infopico.com/2026/12/05/25n-inauguraron-la-muestra-artistica-ojos-que-si-ven-en-el-palacio-municipal-de-general-pico/",
+    "title": "25N: inauguraron la muestra artística “Ojos que sí ven” en el Palacio Municipal de General Pico",
+    "attempts": 0
+  },
+  {
+    "site": "Info Pico",
+    "url": "https://www.infopico.com/2026/12/05/brochas-y-compromiso-comunitario-unas-50-personas-se-sumaron-para-renovar-el-frente-del-hospital-centeno/",
+    "title": "Brochas y compromiso comunitario: unas 50 personas se sumaron para renovar el frente del Hospital Centeno",
+    "attempts": 0
+  },
+  {
+    "site": "Info Pico",
+    "url": "https://www.infopico.com/2026/12/05/el-cementerio-municipal-de-general-pico-tendra-nuevos-horarios-de-apertura/",
+    "title": "El Cementerio Municipal de General Pico tendrá nuevos horarios de apertura",
+    "attempts": 0
+  },
+  {
+    "site": "Info Pico",
+    "url": "https://www.infopico.com/2026/12/05/general-pico-llegara-al-100-de-alumbrado-led-180-nuevos-artefactos-para-la-peron-y-las-rotondas-de-pueblo-nuevo-y-trebolares/",
+    "title": "General Pico llegará al 100% de alumbrado LED: 180 nuevos artefactos para la Perón y las rotondas de Pueblo Nuevo y Trebolares",
+    "attempts": 0
+  },
+  {
+    "site": "Info Pico",
+    "url": "https://www.infopico.com/2026/12/05/general-pico-paso-de-un-acueducto-a-cuatro-y-tendra-mas-de-12-millones-de-litros-de-reserva-de-agua/",
+    "title": "General Pico pasó de un acueducto a cuatro y tendrá más de 12 millones de litros de reserva de agua",
+    "attempts": 0
+  },
+  {
+    "site": "Info Pico",
+    "url": "https://www.infopico.com/2026/12/05/independiente-abre-su-pileta-el-domingo-6-de-diciembre-y-lanza-la-temporada-de-verano-con-colonia-jardincito-y-deportes/",
+    "title": "Independiente abre su pileta el domingo 6 de diciembre y lanza la temporada de verano con colonia, jardincito y deportes",
+    "attempts": 0
+  },
+  {
+    "site": "Info Pico",
+    "url": "https://www.infopico.com/2026/12/05/metileo-despedira-el-ano-con-el-cierre-de-los-talleres-culturales-feria-de-artesanos-y-el-encendido-del-arbol-de-navidad/",
+    "title": "Metileo despedirá el año con el cierre de los Talleres Culturales, feria de artesanos y el encendido del árbol de Navidad",
+    "attempts": 0
+  },
+  {
+    "site": "Info Pico",
+    "url": "https://www.infopico.com/2026/12/05/susto-en-el-barrio-malvinas-una-sarten-olvidada-genero-gran-cantidad-de-humo-en-un-departamento/",
+    "title": "Susto en el barrio Malvinas: una sartén olvidada generó gran cantidad de humo en un departamento",
+    "attempts": 0
+  },
+  {
+    "site": "Info Pico",
+    "url": "https://www.infopico.com/2026/12/05/susto-en-santa-fe-un-camionero-de-general-pico-logro-sofocar-un-principio-de-incendio-en-su-transporte-cargado-con-trigo/",
+    "title": "Susto en Santa Fe: un camionero de General Pico logró sofocar un principio de incendio en su transporte cargado con trigo",
+    "attempts": 0
+  },
+  {
+    "site": "LetraP",
+    "url": "https://www.letrap.com.ar/politica/el-consejo-la-magistratura-y-el-gobierno-porteno-amplian-la-atencion-tramitar-el-cud-una-nueva-sede-el-microcentro-n5428783",
+    "title": null,
+    "attempts": 0
+  },
+  {
+    "site": "LetraP",
+    "url": "https://www.letrap.com.ar/politica/entre-la-cuna-y-la-escuela-la-politica-frente-la-desigualdad-n5428786",
+    "title": null,
+    "attempts": 0
+  },
+  {
+    "site": "LetraP",
+    "url": "https://www.letrap.com.ar/sociedad/gabriel-katopodis-fue-san-nicolas-y-manuel-passaglia-le-lanzo-un-fuerte-desafio-n5428794",
+    "title": null,
+    "attempts": 0
+  },
+  {
+    "site": "El Diario de La Pampa",
+    "url": "https://www.eldiariodelapampa.com.ar/deportes/84126/mundial-de-natacion--hein-sigue-cosechando-medallas",
+    "title": null,
+    "attempts": 0
+  },
+  {
+    "site": "El Diario de La Pampa",
+    "url": "https://www.eldiariodelapampa.com.ar/deportes/84128/tras-una-protesta-de-los-hinchas-el-united-de-pochettino-logro-su-primera-victoria",
+    "title": null,
+    "attempts": 0
+  },
+  {
+    "site": "El Diario de La Pampa",
+    "url": "https://www.eldiariodelapampa.com.ar/la-pampa/84117/prision-preventiva-para-el-camionero-por-el-choque-fatal-en-la-ruta-35",
+    "title": null,
+    "attempts": 0
+  },
+  {
+    "site": "El Diario de La Pampa",
+    "url": "https://www.eldiariodelapampa.com.ar/la-pampa/84118/comunidades-ranqueles-reclaman-que-no-caiga-la-ley-que-frena-los-desalojos",
+    "title": null,
+    "attempts": 0
+  },
+  {
+    "site": "El Diario de La Pampa",
+    "url": "https://www.eldiariodelapampa.com.ar/la-pampa/84119/caso-serraino--el-stj-cerro-la-causa-contra-molina-porque-la-justicia-tardo-18-anos",
+    "title": null,
+    "attempts": 0
+  },
+  {
+    "site": "El Diario de La Pampa",
+    "url": "https://www.eldiariodelapampa.com.ar/la-pampa/84120/buscan-a-una-joven-de-29-anos-en-santa-rosa",
+    "title": null,
+    "attempts": 0
+  },
+  {
+    "site": "El Diario de La Pampa",
+    "url": "https://www.eldiariodelapampa.com.ar/la-pampa/84122/tarjetas-de-credito--el-gobierno-propone-la-compra-y-venta-de-las-deudas-de-cupones-comerciales",
+    "title": null,
+    "attempts": 0
+  },
+  {
+    "site": "El Diario de La Pampa",
+    "url": "https://www.eldiariodelapampa.com.ar/la-pampa/84123/santa-rosa-renueva-180-metros-de-la-red-cloacal-en-villa-santillan",
+    "title": null,
+    "attempts": 0
+  },
+  {
+    "site": "El Diario de La Pampa",
+    "url": "https://www.eldiariodelapampa.com.ar/la-pampa/84127/nueva-jornada-de-castracion-en-la-unidad-basica-de-villa-parque",
+    "title": null,
+    "attempts": 0
+  },
+  {
+    "site": "El Diario de La Pampa",
+    "url": "https://www.eldiariodelapampa.com.ar/la-pampa/84130/el-instituto-superior-policial-cerro-el-ciclo-lectivo-2026-",
+    "title": null,
+    "attempts": 0
+  },
+  {
+    "site": "El Diario de La Pampa",
+    "url": "https://www.eldiariodelapampa.com.ar/pais/84121/tras-el-encuentro-del-mercosur-milei-volvio-a-cargar-contra-lula-por-la-pobreza-en-brasil",
+    "title": null,
+    "attempts": 0
+  },
+  {
+    "site": "El Diario de La Pampa",
+    "url": "https://www.eldiariodelapampa.com.ar/pais/84124/el-gobierno-envia-una-ley-para-digitalizar-titulos-valores-y-abaratar-el-credito-a-pymes",
+    "title": null,
+    "attempts": 0
+  },
+  {
+    "site": "El Diario de La Pampa",
+    "url": "https://www.eldiariodelapampa.com.ar/pais/84125/advierten-que-el-riesgo-electoral-frena-a-los-activos-financieros-y-recuperacion-baja-en-2027",
+    "title": null,
+    "attempts": 0
+  },
+  {
+    "site": "El Diario de La Pampa",
+    "url": "https://www.eldiariodelapampa.com.ar/pais/84129/rige-un-nuevo-aumento-y-los-senadores-pasaran-a-cobrar-13-millones-a-partir-de-2027",
+    "title": null,
+    "attempts": 0
+  },
+  {
+    "site": "Plan B Noticias",
+    "url": "https://www.planbnoticias.com.ar/index.php/2026/12/05/buscan-a-una-mujer-de-29-anos/",
+    "title": "Buscan a una mujer de 29 años",
+    "attempts": 0
+  },
+  {
+    "site": "Plan B Noticias",
+    "url": "https://www.planbnoticias.com.ar/index.php/2026/12/05/colapinto-largara-decimotercero-en-el-gran-premio-de-abu-dhabi-de-formula-1/",
+    "title": "Colapinto largará decimotercero en el Gran Premio de Abu Dhabi de Fórmula 1",
+    "attempts": 0
+  },
+  {
+    "site": "Plan B Noticias",
+    "url": "https://www.planbnoticias.com.ar/index.php/2026/12/05/el-juicio-al-gendarme-acusado-por-el-ataque-a-pablo-grillo-debera-avanzar-sin-nuevas-demoras/",
+    "title": "El juicio al gendarme acusado por el ataque a Pablo Grillo deberá avanzar sin nuevas demoras",
+    "attempts": 0
+  },
+  {
+    "site": "Plan B Noticias",
+    "url": "https://www.planbnoticias.com.ar/index.php/2026/12/05/el-municipio-renueva-180-metros-de-la-red-cloacal-en-villa-santillan/",
+    "title": "El Municipio renueva 180 metros de la red cloacal en Villa Santillán",
+    "attempts": 0
+  },
+  {
+    "site": "Plan B Noticias",
+    "url": "https://www.planbnoticias.com.ar/index.php/2026/12/05/femicidio-en-tucuman-asesinaron-a-una-joven-de-22-anos-y-detuvieron-a-su-expareja/",
+    "title": "Femicidio en Tucumán: asesinaron a una joven de 22 años y detuvieron a su expareja",
+    "attempts": 0
+  },
+  {
+    "site": "Plan B Noticias",
+    "url": "https://www.planbnoticias.com.ar/index.php/2026/12/05/hoy-todos-somos-h-i-j-o-s-el-10d-se-construye-de-abajo-hacia-arriba/",
+    "title": "Hoy todos somos H.I.J.O.S.: el 10D se construye de abajo hacia arriba",
+    "attempts": 0
+  },
+  {
+    "site": "Plan B Noticias",
+    "url": "https://www.planbnoticias.com.ar/index.php/2026/12/05/la-uca-critico-al-indec-y-sus-mediciones-no-es-autonomo-es-como-una-secretaria/",
+    "title": "La UCA criticó al INDEC y sus mediciones: “No es autónomo, es como una secretaría”",
+    "attempts": 0
+  },
+  {
+    "site": "Plan B Noticias",
+    "url": "https://www.planbnoticias.com.ar/index.php/2026/12/05/mundial-de-natacion-agostina-hein-hizo-historia-y-consiguio-la-medalla-de-bronce-en-los-400-metros-combinados/",
+    "title": "Mundial de Natación: Agostina Hein hizo historia y consiguió la medalla de bronce en los 400 metros combinados",
+    "attempts": 0
+  },
+  {
+    "site": "Plan B Noticias",
+    "url": "https://www.planbnoticias.com.ar/index.php/2026/12/05/realizaron-jornada-de-castracion-en-la-unidad-basica-de-villa-parque-y-ya-superaron-las-500-intervenciones/",
+    "title": "Realizaron jornada de castración en la Unidad Básica de Villa Parque y ya superaron las 500 intervenciones",
+    "attempts": 0
+  },
+  {
+    "site": "Plan B Noticias",
+    "url": "https://www.planbnoticias.com.ar/index.php/2026/12/05/toay-lanzaron-la-correcaminata-cuatro-rios-un-desafio-original/",
+    "title": "Toay: lanzaron la correcaminata “Cuatro ríos, un desafío original”",
+    "attempts": 0
+  },
+  {
+    "site": "Diario Textual",
+    "url": "https://diariotextual.com/inicio/index.php/2026/12/05/buscan-a-una-mujer-de-29-anos-en-santa-rosa/",
+    "title": null,
+    "attempts": 0
+  },
+  {
+    "site": "Radio Kermes",
+    "url": "https://www.radiokermes.com/noticias/32489-inauguran-el-mural-ola-verde",
     "title": null,
     "attempts": 0
   }
