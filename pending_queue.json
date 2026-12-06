@@ -3,7 +3,7 @@
     "site": "El Diario de La Pampa",
     "url": "https://www.eldiariodelapampa.com.ar/deportes/80807/la-autocritica-de-colapinto-tras-chocar-con-gasly--fue-un-error-grande-y-grave",
     "title": "Autocr&iacute;tica y sanci&oacute;n para el GP de Bar&eacute;in",
-    "attempts": 8
+    "attempts": 9
   },
   {
     "site": "El Diario de La Pampa",
@@ -60680,6 +60680,54 @@
   {
     "site": "Radio Kermes",
     "url": "https://www.radiokermes.com/noticias/32492-agenda-cultural-kermesera-39",
+    "title": null,
+    "attempts": 0
+  },
+  {
+    "site": "Pampa Diario",
+    "url": "https://www.pampadiario.com/single-post.php?id=83887",
+    "title": null,
+    "attempts": 0
+  },
+  {
+    "site": "Pampa Diario",
+    "url": "https://www.pampadiario.com/single-post.php?id=83890",
+    "title": null,
+    "attempts": 0
+  },
+  {
+    "site": "Pampa Diario",
+    "url": "https://www.pampadiario.com/single-post.php?id=83892",
+    "title": null,
+    "attempts": 0
+  },
+  {
+    "site": "LetraP",
+    "url": "https://www.letrap.com.ar/la-quinta-pata/javier-milei-un-topo-el-mercosur-jaque-la-industria-nacional-n5428782",
+    "title": null,
+    "attempts": 0
+  },
+  {
+    "site": "LetraP",
+    "url": "https://www.letrap.com.ar/politica/las-paso-salvadoras-del-peronismo-n5428791",
+    "title": null,
+    "attempts": 0
+  },
+  {
+    "site": "LetraP",
+    "url": "https://www.letrap.com.ar/politica/los-caminos-enzo-fullone-rio-negro-adonde-va-el-tercer-soldado-los-milei-la-patagonia-n5428787",
+    "title": null,
+    "attempts": 0
+  },
+  {
+    "site": "LetraP",
+    "url": "https://www.letrap.com.ar/politica/pami-la-factura-que-debe-gabriel-bornoroni-cordoba-n5428789",
+    "title": null,
+    "attempts": 0
+  },
+  {
+    "site": "LetraP",
+    "url": "https://www.letrap.com.ar/politica/por-que-gustavo-saenz-pisa-su-candidatura-n5428680",
     "title": null,
     "attempts": 0
   }
