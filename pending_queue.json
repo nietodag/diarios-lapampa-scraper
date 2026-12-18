@@ -1,285 +1,9 @@
 [
   {
-    "site": "Plan B Noticias",
-    "url": "https://www.planbnoticias.com.ar/index.php/2026/09/26/la-autocritica-de-colapinto-tras-chocar-con-gasly-fue-un-error-grande-y-grave/",
-    "title": "La autocrítica de Colapinto tras chocar con Gasly: “Fue un error grande y grave”",
-    "attempts": 19
-  },
-  {
-    "site": "Plan B Noticias",
-    "url": "https://www.planbnoticias.com.ar/index.php/2026/09/26/la-municipalidad-limpio-cuencos-y-bocas-de-registro/",
-    "title": "La Municipalidad limpió cuencos y bocas de registro",
-    "attempts": 0
-  },
-  {
-    "site": "En Boca de Todos HD",
-    "url": "https://www.enbocadetodoshd.com.ar/deportes/2026/9/26/fco-se-sumo-a-la-estudiantina-vinimos-al-playon-de-la-21-para-mostrar-lo-que-es-el-basquet-de-ferro--117194.html",
-    "title": null,
-    "attempts": 0
-  },
-  {
-    "site": "En Boca de Todos HD",
-    "url": "https://www.enbocadetodoshd.com.ar/locales/2026/9/26/comerciante-piquense-no-puede-ser-que-pague-un-millon-quinientos-de-luz-y-un-millon-doscientos-de-al-117196.html",
-    "title": null,
-    "attempts": 0
-  },
-  {
-    "site": "En Boca de Todos HD",
-    "url": "https://www.enbocadetodoshd.com.ar/locales/2026/9/26/estudiantina-en-general-pico-a-partir-de-las-14-horas-arrancamos-con-futbol-voley-y-el-resto-de-las--117195.html",
-    "title": null,
-    "attempts": 0
-  },
-  {
-    "site": "En Boca de Todos HD",
-    "url": "https://www.enbocadetodoshd.com.ar/locales/2026/9/26/multicompras-nuevos-articulos-sorteos-descuentos-y-bicicletas-a-bateria-para-mama-video-117197.html",
-    "title": null,
-    "attempts": 0
-  },
-  {
-    "site": "En Boca de Todos HD",
-    "url": "https://www.enbocadetodoshd.com.ar/mi-barrio/2026/9/26/necrologicas-general-pico-117183.html",
-    "title": null,
-    "attempts": 0
-  },
-  {
-    "site": "Pampa Diario",
-    "url": "https://www.pampadiario.com/single-post.php?id=82801",
-    "title": null,
-    "attempts": 0
-  },
-  {
-    "site": "Pampa Diario",
-    "url": "https://www.pampadiario.com/single-post.php?id=82802",
-    "title": null,
-    "attempts": 0
-  },
-  {
-    "site": "Info Pico",
-    "url": "https://www.infopico.com/2026/09/26/capacitaron-a-mas-de-140-inspectores-y-evaluadores-viales-de-toda-la-provincia/",
-    "title": "Capacitaron a más de 140 inspectores y evaluadores viales de toda la provincia",
-    "attempts": 0
-  },
-  {
-    "site": "Info Pico",
-    "url": "https://www.infopico.com/2026/09/26/tecnologia-y-realidad-local-el-desafio-de-aplicar-urologia-de-vanguardia-en-la-pampa/",
-    "title": "Tecnología y realidad local: el desafío de aplicar urología de vanguardia en La Pampa",
-    "attempts": 0
-  },
-  {
-    "site": "Info Pico",
-    "url": "https://www.infopico.com/2026/09/26/tres-desarrollos-productivos-pampeanos-fueron-distinguidos-con-el-sello-de-buen-diseno-argentino/",
-    "title": "Tres desarrollos productivos pampeanos fueron distinguidos con el Sello de Buen Diseño Argentino",
-    "attempts": 0
-  },
-  {
-    "site": "La Arena",
-    "url": "https://www.laarena.com.ar/el-mundo/el-papa-leon-xiv-celebro-una-misa-multitudinaria-en-paris-20269261600",
-    "title": null,
-    "attempts": 0
-  },
-  {
-    "site": "La Arena",
-    "url": "https://www.laarena.com.ar/el-mundo/rusia-condeno-ataques-de-occidente-a-la-paz-y-el-multilateralismo-202692616380",
-    "title": null,
-    "attempts": 0
-  },
-  {
-    "site": "La Arena",
-    "url": "https://www.laarena.com.ar/el-pais/insolito-cobro-110-millones-por-un-despido-y-al-dia-siguiente-volvio-al-estado-nacional-202692616530",
-    "title": null,
-    "attempts": 0
-  },
-  {
-    "site": "La Arena",
-    "url": "https://www.laarena.com.ar/el-pais/provoco-un-choque-murieron-cuatro-personas-y-quedo-detenido-con-prision-preventiva-20269261640",
-    "title": null,
-    "attempts": 0
-  },
-  {
-    "site": "La Arena",
-    "url": "https://www.laarena.com.ar/la-pampa/arauz-avanza-en-un-proyecto-para-crear-una-reserva-natural-y-proteger-su-patrimonio-202692617140",
-    "title": null,
-    "attempts": 0
-  },
-  {
-    "site": "La Arena",
-    "url": "https://www.laarena.com.ar/la-pampa/catrilo-el-municipio-refuerza-el-pedido-a-los-vecinos-para-mantener-limpia-la-localidad-202692616160",
-    "title": null,
-    "attempts": 0
-  },
-  {
-    "site": "El Diario de La Pampa",
-    "url": "https://www.eldiariodelapampa.com.ar/deportes/80810/estudiantes-y-rosario-central-definen-la-supercopa-internacional",
-    "title": null,
-    "attempts": 0
-  },
-  {
-    "site": "El Diario de La Pampa",
-    "url": "https://www.eldiariodelapampa.com.ar/la-pampa/80814/santa-rosa-refuerza-la-limpieza-de-cuencos-y-bocas-de-tormenta-ante-el-nino",
-    "title": null,
-    "attempts": 0
-  },
-  {
-    "site": "El Diario de La Pampa",
-    "url": "https://www.eldiariodelapampa.com.ar/pais/80808/bullrich-se-diferencio-de-milei-y-repudio-la-condena-contra-los-periodistas-en-formosa",
-    "title": null,
-    "attempts": 0
-  },
-  {
-    "site": "El Diario de La Pampa",
-    "url": "https://www.eldiariodelapampa.com.ar/pais/80809/gobernadores-de-buen-vinculo-con-la-rosada-preparan-una-tercera-posicion",
-    "title": null,
-    "attempts": 0
-  },
-  {
-    "site": "El Diario de La Pampa",
-    "url": "https://www.eldiariodelapampa.com.ar/pais/80811/de-10-sectores-que-mas-crecieron-en-la-era-milei-8-tienen-resultados-laborales-negativos",
-    "title": null,
-    "attempts": 0
-  },
-  {
-    "site": "El Diario de La Pampa",
-    "url": "https://www.eldiariodelapampa.com.ar/pais/80812/debate-del-proyecto-de-malvinas-en-diputados--la-oposicion-habla-de-un-caballo-de-troya",
-    "title": null,
-    "attempts": 0
-  },
-  {
-    "site": "El Diario de La Pampa",
-    "url": "https://www.eldiariodelapampa.com.ar/pais/80813/las-provincias-aumentaron-el-gasto-y-volvieron-al-deficit",
-    "title": null,
-    "attempts": 0
-  },
-  {
-    "site": "El Diario de La Pampa",
-    "url": "https://www.eldiariodelapampa.com.ar/pais/80815/segun-el-presupuesto-el-gasto-por-empleado-del-congreso-sera-de-casi-6-millones-mensuales",
-    "title": null,
-    "attempts": 0
-  },
-  {
-    "site": "En Boca de Todos HD",
-    "url": "https://www.enbocadetodoshd.com.ar/provinciales/2026/9/26/jabalies-la-invasion-que-crece-en-la-pampa-y-otras-provincias-video-117192.html",
-    "title": null,
-    "attempts": 0
-  },
-  {
-    "site": "En Boca de Todos HD",
-    "url": "https://www.enbocadetodoshd.com.ar/provinciales/2026/9/26/la-logica-del-derecho-penal-juvenil-es-educativa-y-no-adultocentrica-117189.html",
-    "title": null,
-    "attempts": 0
-  },
-  {
-    "site": "En Boca de Todos HD",
-    "url": "https://www.enbocadetodoshd.com.ar/provinciales/2026/9/26/un-pampeano-recibio-una-beca-completa-para-realizar-un-doctorado-en-china-117199.html",
-    "title": null,
-    "attempts": 0
-  },
-  {
-    "site": "En Boca de Todos HD",
-    "url": "https://www.enbocadetodoshd.com.ar/salud/2026/9/26/cardio-365-en-pico-mas-de-400-personas-conocieron-los-resultados-del-programa-y-se-capacitaron-en-rc-117200.html",
-    "title": null,
-    "attempts": 0
-  },
-  {
-    "site": "Info Pico",
-    "url": "https://www.infopico.com/2026/09/26/estamos-viendo-mucho-sifilis-que-estaba-desterrada-el-alerta-de-una-ginecologa-por-las-infecciones-de-transmision-sexual/",
-    "title": "«Estamos viendo mucho sífilis, que estaba desterrada»: el alerta de una ginecóloga por las infecciones de transmisión sexual",
-    "attempts": 0
-  },
-  {
-    "site": "Info Pico",
-    "url": "https://www.infopico.com/2026/09/26/hay-que-cumplir-el-convenio-gobbi-califico-el-decreto-de-nacion-sobre-los-nihuiles-como-un-avasallamiento-de-los-derechos-pampeanos/",
-    "title": "«Hay que cumplir el convenio»: Gobbi calificó el decreto de Nación sobre Los Nihuiles como «un avasallamiento de los derechos pampeanos»",
-    "attempts": 0
-  },
-  {
-    "site": "Info Pico",
-    "url": "https://www.infopico.com/2026/09/26/un-ciclista-fue-hospitalizado-tras-colisionar-con-una-motocicleta/",
-    "title": "Un ciclista fue hospitalizado tras colisionar con una motocicleta",
-    "attempts": 0
-  },
-  {
-    "site": "Info Pico",
-    "url": "https://www.infopico.com/2026/09/26/un-motociclista-perdio-el-control-y-cayo-sobre-la-avenida-brunengo-el-casco-evito-lesiones-graves/",
-    "title": "Un motociclista perdió el control y cayó sobre la avenida Brunengo: el casco evitó lesiones graves",
-    "attempts": 0
-  },
-  {
-    "site": "La Arena",
-    "url": "https://www.laarena.com.ar/deportes/en-un-final-caliente-rosario-central-le-gano-a-estudiantes-por-la-supercopa-internacional-202692618360",
-    "title": null,
-    "attempts": 0
-  },
-  {
-    "site": "La Arena",
-    "url": "https://www.laarena.com.ar/deportes/espana-derroto-a-inglaterra-por-la-liga-de-naciones-de-la-uefa-20269261830",
-    "title": null,
-    "attempts": 0
-  },
-  {
-    "site": "La Arena",
-    "url": "https://www.laarena.com.ar/deportes/river-le-gano-a-velez-en-un-amistoso-durante-el-parate-por-la-fecha-fifa-20269261700",
-    "title": null,
-    "attempts": 0
-  },
-  {
-    "site": "La Arena",
-    "url": "https://www.laarena.com.ar/el-mundo/naza-recibio-premio-del-publico-en-festival-de-san-sebastian-20269261970",
-    "title": null,
-    "attempts": 0
-  },
-  {
-    "site": "La Arena",
-    "url": "https://www.laarena.com.ar/el-mundo/starlink-rusia-lanzo-ataque-contra-un-centro-de-datos-en-kiev-202692617570",
-    "title": null,
-    "attempts": 0
-  },
-  {
-    "site": "La Arena",
-    "url": "https://www.laarena.com.ar/el-pais/una-poliza-aseguro-como-personal-de-catering-al-intendente-de-olivos-y-coordinadoras-202692617540",
-    "title": null,
-    "attempts": 0
-  },
-  {
-    "site": "La Arena",
-    "url": "https://www.laarena.com.ar/la-pampa/el-hospital-favaloro-expuso-sus-avances-contra-el-suh-en-un-congreso-nacional-de-salud-202692619540",
-    "title": null,
-    "attempts": 0
-  },
-  {
-    "site": "La Arena",
-    "url": "https://www.laarena.com.ar/la-pampa/expo-luiggense-en-la-sanidad-animal-no-daremos-ni-un-paso-atras-202692618240",
-    "title": null,
-    "attempts": 0
-  },
-  {
-    "site": "La Arena",
-    "url": "https://www.laarena.com.ar/la-pampa/turismo-el-pj-denuncia-deficit-de-us-4-mil-millones-20269261900",
-    "title": null,
-    "attempts": 0
-  },
-  {
-    "site": "La Arena",
-    "url": "https://www.laarena.com.ar/la-pampa/un-ciclista-hospitalizado-tras-un-choque-contra-una-motocicleta-202692619440",
-    "title": null,
-    "attempts": 0
-  },
-  {
-    "site": "El Diario de La Pampa",
-    "url": "https://www.eldiariodelapampa.com.ar/culturales/80817/la-feria-provincial-del-libro-2026-ofrecera-talleres-de-lectura-y-escritura-",
-    "title": null,
-    "attempts": 0
-  },
-  {
-    "site": "El Diario de La Pampa",
-    "url": "https://www.eldiariodelapampa.com.ar/culturales/80819/arbol-presenta-atemporal-en-el-teatro-espanol",
-    "title": null,
-    "attempts": 0
-  },
-  {
     "site": "El Diario de La Pampa",
     "url": "https://www.eldiariodelapampa.com.ar/la-pampa/80818/xderechos-cerro-su-edicion-2026-en-winifreda",
-    "title": null,
-    "attempts": 0
+    "title": "X+Derechos cerr&oacute; su edici&oacute;n 2026 en Winifreda",
+    "attempts": 1
   },
   {
     "site": "El Diario de La Pampa",
@@ -66656,6 +66380,276 @@
   {
     "site": "Diario Textual",
     "url": "https://diariotextual.com/inicio/index.php/2026/12/18/un-adolescente-disparo-cuatro-veces-en-un-colegio-de-cruz-del-eje-y-luego-se-quito-la-vida/",
+    "title": null,
+    "attempts": 0
+  },
+  {
+    "site": "Pampa Diario",
+    "url": "https://www.pampadiario.com/single-post.php?id=84072",
+    "title": null,
+    "attempts": 0
+  },
+  {
+    "site": "Pampa Diario",
+    "url": "https://www.pampadiario.com/single-post.php?id=84082",
+    "title": null,
+    "attempts": 0
+  },
+  {
+    "site": "Pampa Diario",
+    "url": "https://www.pampadiario.com/single-post.php?id=84091",
+    "title": null,
+    "attempts": 0
+  },
+  {
+    "site": "La Arena",
+    "url": "https://www.laarena.com.ar/el-mundo/alemania-camara-alta-aprueba-examinar-una-ilegalizacion-del-partido-de-extrema-derecha-afd-2026121818230",
+    "title": null,
+    "attempts": 0
+  },
+  {
+    "site": "La Arena",
+    "url": "https://www.laarena.com.ar/el-pais/el-desempleo-subio-a-8-3-el-nivel-mas-alto-desde-2021-1-9-millones-de-desocupados-2026121818300",
+    "title": null,
+    "attempts": 0
+  },
+  {
+    "site": "La Arena",
+    "url": "https://www.laarena.com.ar/la-pampa/conhello-ziliotto-entrego-viviendas-y-confirmo-licitacion-del-nuevo-colegio-secundario-2026121820120",
+    "title": null,
+    "attempts": 0
+  },
+  {
+    "site": "La Arena",
+    "url": "https://www.laarena.com.ar/la-pampa/desempleo-el-conglomerado-pampeano-trepo-al-13-1-en-el-tercer-trimestre-2026121816300",
+    "title": null,
+    "attempts": 0
+  },
+  {
+    "site": "La Arena",
+    "url": "https://www.laarena.com.ar/la-pampa/intronati-lamento-que-no-se-debata-el-proyecto-de-peajes-provinciales-2026121819340",
+    "title": null,
+    "attempts": 0
+  },
+  {
+    "site": "La Arena",
+    "url": "https://www.laarena.com.ar/la-pampa/la-municipalidad-de-santa-rosa-lanza-la-moratoria-2027-para-regularizar-deudas-2026121819550",
+    "title": null,
+    "attempts": 0
+  },
+  {
+    "site": "La Arena",
+    "url": "https://www.laarena.com.ar/la-pampa/salud-lanzo-un-programa-para-combatir-el-sedentarismo-2026121820100",
+    "title": null,
+    "attempts": 0
+  },
+  {
+    "site": "La Arena",
+    "url": "https://www.laarena.com.ar/la-pampa/una-piquense-floja-en-historia-202612181750",
+    "title": null,
+    "attempts": 0
+  },
+  {
+    "site": "LetraP",
+    "url": "https://www.letrap.com.ar/congreso/se-cayo-la-causa-que-investigaba-un-asesor-victoria-villarruel-amenazas-al-secretario-bullrich-n5429138",
+    "title": null,
+    "attempts": 0
+  },
+  {
+    "site": "LetraP",
+    "url": "https://www.letrap.com.ar/politica/aguinaldo-santa-fe-verde-seis-provincias-salen-al-mercado-cumplir-pagos-y-otras-llegan-rojo-n5429143",
+    "title": null,
+    "attempts": 0
+  },
+  {
+    "site": "LetraP",
+    "url": "https://www.letrap.com.ar/politica/jujuy-federico-canedi-presenta-un-libro-y-asoma-medio-la-interna-atauche-y-quintar-n5429145",
+    "title": null,
+    "attempts": 0
+  },
+  {
+    "site": "LetraP",
+    "url": "https://www.letrap.com.ar/politica/victoria-tolosa-paz-tambien-se-sube-la-carrera-la-gobernacion-y-camina-la-costa-la-paso-la-mira-n5429142",
+    "title": null,
+    "attempts": 0
+  },
+  {
+    "site": "El Diario de La Pampa",
+    "url": "https://www.eldiariodelapampa.com.ar/culturales/84724/coquito-asteroide-presenta-corazoneando-8-canciones-en-anguil",
+    "title": null,
+    "attempts": 0
+  },
+  {
+    "site": "El Diario de La Pampa",
+    "url": "https://www.eldiariodelapampa.com.ar/la-pampa/84723/habra-un-fuerte-operativo-de-seguridad-por-la-final-del-regional-amateur",
+    "title": null,
+    "attempts": 0
+  },
+  {
+    "site": "El Diario de La Pampa",
+    "url": "https://www.eldiariodelapampa.com.ar/la-pampa/84725/la-reforma-tendra-un-nuevo-puente-y-una-renovada-travesia-urbana",
+    "title": null,
+    "attempts": 0
+  },
+  {
+    "site": "El Diario de La Pampa",
+    "url": "https://www.eldiariodelapampa.com.ar/la-pampa/84726/cinco-empresas-pampeanas-avanzan-en-sus-planes-de-exportacion-con-apoyo-provincial",
+    "title": null,
+    "attempts": 0
+  },
+  {
+    "site": "El Diario de La Pampa",
+    "url": "https://www.eldiariodelapampa.com.ar/la-pampa/84727/fernanda-alonso-no-descarto-ser-candidata-a-gobernadora",
+    "title": null,
+    "attempts": 0
+  },
+  {
+    "site": "El Diario de La Pampa",
+    "url": "https://www.eldiariodelapampa.com.ar/la-pampa/84729/la-pampa-lanzo-un-programa-para-reducir-el-sedentarismo-con-pequenos-cambios-diarios",
+    "title": null,
+    "attempts": 0
+  },
+  {
+    "site": "El Diario de La Pampa",
+    "url": "https://www.eldiariodelapampa.com.ar/la-pampa/84730/ziliotto-entrego-viviendas-en-conhello-y-anuncio-una-inversion-millonaria-para-el-colegio",
+    "title": null,
+    "attempts": 0
+  },
+  {
+    "site": "El Diario de La Pampa",
+    "url": "https://www.eldiariodelapampa.com.ar/la-pampa/84731/comenzo-el-programa-cuidar-vidas-en-todos-los-puestos-camineros",
+    "title": null,
+    "attempts": 0
+  },
+  {
+    "site": "El Diario de La Pampa",
+    "url": "https://www.eldiariodelapampa.com.ar/la-pampa/84732/santa-rosa-lanza-una-moratoria-para-regularizar-deudas-municipales",
+    "title": null,
+    "attempts": 0
+  },
+  {
+    "site": "El Diario de La Pampa",
+    "url": "https://www.eldiariodelapampa.com.ar/la-pampa/84733/el-partido-humanista-renovo-sus-autoridades",
+    "title": null,
+    "attempts": 0
+  },
+  {
+    "site": "El Diario de La Pampa",
+    "url": "https://www.eldiariodelapampa.com.ar/pais/84717/el-desempleo-subio-a-83-en-porciento--en-el-pais-el-nivel-mas-alto-desde-2021",
+    "title": null,
+    "attempts": 0
+  },
+  {
+    "site": "El Diario de La Pampa",
+    "url": "https://www.eldiariodelapampa.com.ar/pais/84722/milei-hablara-por-cadena-nacional-el-martes-que-viene-y-definio-la-entrevista-con-rosemblat",
+    "title": null,
+    "attempts": 0
+  },
+  {
+    "site": "El Diario de La Pampa",
+    "url": "https://www.eldiariodelapampa.com.ar/pais/84728/una-consigna-anarquista-aparecio-en-paquetes-explosivos-enviados-a-ypf-y-parques-nacionales",
+    "title": null,
+    "attempts": 0
+  },
+  {
+    "site": "Plan B Noticias",
+    "url": "https://www.planbnoticias.com.ar/index.php/2026/12/18/allanamientos-recuperaron-en-santa-rosa-una-motocicleta-sustraida-en-winifreda/",
+    "title": "Allanamientos: Recuperaron en Santa Rosa una motocicleta sustraída en Winifreda",
+    "attempts": 0
+  },
+  {
+    "site": "Plan B Noticias",
+    "url": "https://www.planbnoticias.com.ar/index.php/2026/12/18/alonso-hablo-de-sus-aspiraciones-para-2027-y-no-descarto-disputar-la-gobernacion/",
+    "title": "Alonso habló de sus aspiraciones para 2027 y no descartó disputar la Gobernación",
+    "attempts": 0
+  },
+  {
+    "site": "Plan B Noticias",
+    "url": "https://www.planbnoticias.com.ar/index.php/2026/12/18/bompadre-destaco-el-presupuesto-es-el-mejor-de-los-ocho-anos-de-di-napoli/",
+    "title": "Bompadre destacó el presupuesto: “Es el mejor de los ocho años de di Nápoli”",
+    "attempts": 0
+  },
+  {
+    "site": "Plan B Noticias",
+    "url": "https://www.planbnoticias.com.ar/index.php/2026/12/18/este-viernes-el-dolar-oficial-cerro-en-alza-y-termino-en-1-650/",
+    "title": "Este viernes el dólar oficial cerró en alza y terminó en $1.650",
+    "attempts": 0
+  },
+  {
+    "site": "Plan B Noticias",
+    "url": "https://www.planbnoticias.com.ar/index.php/2026/12/18/la-provincia-aumentara-un-50-la-inversion-para-el-pro-vida-verano-2027/",
+    "title": "La Provincia aumentará un 50% la inversión para el Pro Vida Verano 2027",
+    "attempts": 0
+  },
+  {
+    "site": "Plan B Noticias",
+    "url": "https://www.planbnoticias.com.ar/index.php/2026/12/18/montaran-un-operativo-de-seguridad-por-la-final-del-ascenso-al-federal-a/",
+    "title": "Montarán un operativo de seguridad por la final del ascenso al Federal A",
+    "attempts": 0
+  },
+  {
+    "site": "Plan B Noticias",
+    "url": "https://www.planbnoticias.com.ar/index.php/2026/12/18/presentaron-nuevas-tecnologias-para-modernizar-la-produccion-lechera-y-ganadera-en-la-pampa/",
+    "title": "Presentaron nuevas tecnologías para modernizar la producción lechera y ganadera en La Pampa",
+    "attempts": 0
+  },
+  {
+    "site": "Plan B Noticias",
+    "url": "https://www.planbnoticias.com.ar/index.php/2026/12/18/santa-rosa-lanza-la-moratoria-habra-descuentos-de-hasta-el-100-de-los-intereses/",
+    "title": "Santa Rosa lanza la Moratoria: habrá descuentos de hasta el 100% de los intereses",
+    "attempts": 0
+  },
+  {
+    "site": "Plan B Noticias",
+    "url": "https://www.planbnoticias.com.ar/index.php/2026/12/18/viara-contra-los-canos-de-escape-libres-y-los-ruidos-molestos-de-las-motos-en-general-pico/",
+    "title": "Viara contra los caños de escape libres y los ruidos molestos de las motos en General Pico",
+    "attempts": 0
+  },
+  {
+    "site": "Plan B Noticias",
+    "url": "https://www.planbnoticias.com.ar/index.php/2026/12/18/ziliotto-entrego-viviendas-en-conhello-y-anuncio-la-licitacion-del-nuevo-edificio-del-colegio-secundario/",
+    "title": "Ziliotto entregó viviendas en Conhello y anunció la licitación del nuevo edificio del colegio secundario",
+    "attempts": 0
+  },
+  {
+    "site": "Diario Textual",
+    "url": "https://diariotextual.com/inicio/index.php/2026/12/18/fernanda-alonso-se-anota-para-la-gobernacion-pero-evita-aun-un-lanzamiento-la-posibilidad-esta/",
+    "title": null,
+    "attempts": 0
+  },
+  {
+    "site": "Diario Textual",
+    "url": "https://diariotextual.com/inicio/index.php/2026/12/18/la-municipalidad-de-santa-rosa-lanza-la-moratoria-2027-para-regularizar-deudas-desde-este-lunes-21/",
+    "title": null,
+    "attempts": 0
+  },
+  {
+    "site": "Diario Textual",
+    "url": "https://diariotextual.com/inicio/index.php/2026/12/18/pronostican-tormentas-fuertes-y-rafagas-de-mas-de-90-km-h-para-este-sabado-en-la-pampa/",
+    "title": null,
+    "attempts": 0
+  },
+  {
+    "site": "Radio Kermes",
+    "url": "https://www.radiokermes.com/noticias/32622-se-aprobo-el-mejor-presupuesto-municipal-de-di-napoli",
+    "title": null,
+    "attempts": 0
+  },
+  {
+    "site": "Radio Kermes",
+    "url": "https://www.radiokermes.com/noticias/32623-fernana-alonso-se-posiciona-como-candidata-a-gobernadora",
+    "title": null,
+    "attempts": 0
+  },
+  {
+    "site": "Radio Kermes",
+    "url": "https://www.radiokermes.com/noticias/32624-el-mano-a-mano-entre-milei-y-rosemblat-sera-el-miercoles",
+    "title": null,
+    "attempts": 0
+  },
+  {
+    "site": "Radio Kermes",
+    "url": "https://www.radiokermes.com/noticias/32625-efecto-milei-el-desempleo-sube-en-todo-el-pais-y-el-indice-en-la-pampa-es-13-1",
     "title": null,
     "attempts": 0
   }
