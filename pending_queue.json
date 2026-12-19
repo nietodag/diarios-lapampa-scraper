@@ -3,7 +3,7 @@
     "site": "El Diario de La Pampa",
     "url": "https://www.eldiariodelapampa.com.ar/la-pampa/80818/xderechos-cerro-su-edicion-2026-en-winifreda",
     "title": "X+Derechos cerr&oacute; su edici&oacute;n 2026 en Winifreda",
-    "attempts": 2
+    "attempts": 3
   },
   {
     "site": "El Diario de La Pampa",
@@ -66650,6 +66650,30 @@
   {
     "site": "Radio Kermes",
     "url": "https://www.radiokermes.com/noticias/32625-efecto-milei-el-desempleo-sube-en-todo-el-pais-y-el-indice-en-la-pampa-es-13-1",
+    "title": null,
+    "attempts": 0
+  },
+  {
+    "site": "Pampa Diario",
+    "url": "https://www.pampadiario.com/single-post.php?id=84080",
+    "title": null,
+    "attempts": 0
+  },
+  {
+    "site": "Pampa Diario",
+    "url": "https://www.pampadiario.com/single-post.php?id=84090",
+    "title": null,
+    "attempts": 0
+  },
+  {
+    "site": "LetraP",
+    "url": "https://www.letrap.com.ar/politica/ciro-seisas-quiere-seguir-el-senado-santa-fe-pero-ata-su-futuro-al-acuerdo-unidos-rosario-n5428861",
+    "title": null,
+    "attempts": 0
+  },
+  {
+    "site": "LetraP",
+    "url": "https://www.letrap.com.ar/politica/salta-olmedo-y-cornejo-salen-ahuyentar-el-efecto-nadia-marquez-y-se-preparan-enfrentar-saenz-n5429068",
     "title": null,
     "attempts": 0
   }
