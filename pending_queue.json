@@ -3,7 +3,7 @@
     "site": "El Diario de La Pampa",
     "url": "https://www.eldiariodelapampa.com.ar/la-pampa/80818/xderechos-cerro-su-edicion-2026-en-winifreda",
     "title": "X+Derechos cerr&oacute; su edici&oacute;n 2026 en Winifreda",
-    "attempts": 7
+    "attempts": 8
   },
   {
     "site": "El Diario de La Pampa",
@@ -67335,6 +67335,42 @@
     "site": "Radio Kermes",
     "url": "https://www.radiokermes.com/noticias/32631-fiscalia-de-investigaciones-el-consejo-de-la-magistratura-formalizo-el-llamado-a-concurso",
     "title": null,
+    "attempts": 0
+  },
+  {
+    "site": "Pampa Diario",
+    "url": "https://www.pampadiario.com/single-post.php?id=84108",
+    "title": null,
+    "attempts": 0
+  },
+  {
+    "site": "LetraP",
+    "url": "https://www.letrap.com.ar/politica/el-plan-carlos-sadir-romper-gerardo-morales-jujuy-n5429153",
+    "title": null,
+    "attempts": 0
+  },
+  {
+    "site": "LetraP",
+    "url": "https://www.letrap.com.ar/politica/el-plan-w-javier-milei-rio-negro-el-gobernador-suena-como-companero-formula-del-presidente-n5429139",
+    "title": null,
+    "attempts": 0
+  },
+  {
+    "site": "LetraP",
+    "url": "https://www.letrap.com.ar/politica/la-reforma-electoral-martin-llaryora-la-ley-y-la-trampa-n5429127",
+    "title": null,
+    "attempts": 0
+  },
+  {
+    "site": "LetraP",
+    "url": "https://www.letrap.com.ar/politica/outsiders-santa-fe-2027-afuera-n5429148",
+    "title": null,
+    "attempts": 0
+  },
+  {
+    "site": "Plan B Noticias",
+    "url": "https://www.planbnoticias.com.ar/index.php/2026/12/19/river-goleo-a-belgrano-y-se-quedo-con-el-titulo-en-el-trofeo-de-campeones/",
+    "title": "River goleó a Belgrano y se quedó con el título en el Trofeo de Campeones",
     "attempts": 0
   }
 ]
