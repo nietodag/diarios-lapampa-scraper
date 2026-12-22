@@ -3,7 +3,7 @@
     "site": "El Diario de La Pampa",
     "url": "https://www.eldiariodelapampa.com.ar/la-pampa/80818/xderechos-cerro-su-edicion-2026-en-winifreda",
     "title": "X+Derechos cerr&oacute; su edici&oacute;n 2026 en Winifreda",
-    "attempts": 16
+    "attempts": 17
   },
   {
     "site": "El Diario de La Pampa",
@@ -68684,6 +68684,42 @@
   {
     "site": "Radio Kermes",
     "url": "https://www.radiokermes.com/noticias/32650-se-concreto-el-sorteo-del-buen-contribuyente-en-santa-rosa",
+    "title": null,
+    "attempts": 0
+  },
+  {
+    "site": "LetraP",
+    "url": "https://www.letrap.com.ar/ficha-limpia-neuquen-la-probation-levi-la-justicia-tumbo-la-lista-diputados-sobisch-n5429175",
+    "title": null,
+    "attempts": 0
+  },
+  {
+    "site": "LetraP",
+    "url": "https://www.letrap.com.ar/los-costos-ocultos-la-deuda-milei-n5429192",
+    "title": null,
+    "attempts": 0
+  },
+  {
+    "site": "El Diario de La Pampa",
+    "url": "https://www.eldiariodelapampa.com.ar/deportes/84863/eclipse-de-villegas-es-el-campeon",
+    "title": null,
+    "attempts": 0
+  },
+  {
+    "site": "El Diario de La Pampa",
+    "url": "https://www.eldiariodelapampa.com.ar/deportes/84877/leandro-paredes-es-de-oro",
+    "title": null,
+    "attempts": 0
+  },
+  {
+    "site": "El Diario de La Pampa",
+    "url": "https://www.eldiariodelapampa.com.ar/deportes/84878/toto-berizzo-llega-a-newells",
+    "title": null,
+    "attempts": 0
+  },
+  {
+    "site": "El Diario de La Pampa",
+    "url": "https://www.eldiariodelapampa.com.ar/linea-abierta/84875/mensajes-22-12-2026",
     "title": null,
     "attempts": 0
   }
