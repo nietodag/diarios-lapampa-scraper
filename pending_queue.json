@@ -3,7 +3,7 @@
     "site": "El Diario de La Pampa",
     "url": "https://www.eldiariodelapampa.com.ar/la-pampa/80840/victor-purreta-sumo-su-quinta-condena-ahora-por-trafico-de-drogas-en-la-u-4",
     "title": "Victor Purreta sum&oacute; su quinta condena ahora por tr&aacute;fico de drogas en la U-4",
-    "attempts": 9
+    "attempts": 10
   },
   {
     "site": "El Diario de La Pampa",
@@ -70383,6 +70383,30 @@
     "site": "Diario Textual",
     "url": "https://diariotextual.com/inicio/index.php/2026/12/24/en-la-vispera-de-navidad-el-gobierno-debio-pagarle-us-332-millones-al-fmi/",
     "title": null,
+    "attempts": 0
+  },
+  {
+    "site": "La Arena",
+    "url": "https://www.laarena.com.ar/la-region/alerta-meteorologica-por-tormentas-fuertes-viento-y-lluvia-20261224211600",
+    "title": null,
+    "attempts": 0
+  },
+  {
+    "site": "La Arena",
+    "url": "https://www.laarena.com.ar/la-region/investigan-la-muerte-de-tres-flamencos-y-secuestraron-un-arsenal-de-armas-y-municiones-20261224214400",
+    "title": null,
+    "attempts": 0
+  },
+  {
+    "site": "El Diario de La Pampa",
+    "url": "https://www.eldiariodelapampa.com.ar/pais/85008/nueve-ramas-industriales-acumularon-caidas-superiores-al-10-en-porciento--en-los-tres-anos-de-gestion-de-milei",
+    "title": null,
+    "attempts": 0
+  },
+  {
+    "site": "Plan B Noticias",
+    "url": "https://www.planbnoticias.com.ar/index.php/2026/12/24/chile-reclamo-a-la-argentina-por-un-patrullaje-de-gendarmeria-en-una-zona-en-disputa/",
+    "title": "Chile reclamó a la Argentina por un patrullaje de Gendarmería en una zona en disputa",
     "attempts": 0
   }
 ]
