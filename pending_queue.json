@@ -3,7 +3,7 @@
     "site": "El Diario de La Pampa",
     "url": "https://www.eldiariodelapampa.com.ar/la-pampa/80840/victor-purreta-sumo-su-quinta-condena-ahora-por-trafico-de-drogas-en-la-u-4",
     "title": "Victor Purreta sum&oacute; su quinta condena ahora por tr&aacute;fico de drogas en la U-4",
-    "attempts": 10
+    "attempts": 11
   },
   {
     "site": "El Diario de La Pampa",
@@ -70407,6 +70407,36 @@
     "site": "Plan B Noticias",
     "url": "https://www.planbnoticias.com.ar/index.php/2026/12/24/chile-reclamo-a-la-argentina-por-un-patrullaje-de-gendarmeria-en-una-zona-en-disputa/",
     "title": "Chile reclamó a la Argentina por un patrullaje de Gendarmería en una zona en disputa",
+    "attempts": 0
+  },
+  {
+    "site": "LetraP",
+    "url": "https://www.letrap.com.ar/politica/despues-gildo-insfran-la-oposicion-suena-jofre-como-candidato-pero-sufre-mantener-la-unidad-n5429254",
+    "title": null,
+    "attempts": 0
+  },
+  {
+    "site": "LetraP",
+    "url": "https://www.letrap.com.ar/politica/el-concejo-deliberante-rio-grande-encara-el-ultimo-ano-gestion-perez-quien-es-quien-el-recinto-n5428884",
+    "title": null,
+    "attempts": 0
+  },
+  {
+    "site": "LetraP",
+    "url": "https://www.letrap.com.ar/politica/la-pampa-ravier-y-berhongaray-empiezan-una-guerra-encuestas-ver-quien-manda-la-oposicion-n5429245",
+    "title": null,
+    "attempts": 0
+  },
+  {
+    "site": "LetraP",
+    "url": "https://www.letrap.com.ar/politica/unidos-quiere-arrebatarle-al-peronismo-cinco-intendencias-santa-fe-la-pelea-una-una-n5429215",
+    "title": null,
+    "attempts": 0
+  },
+  {
+    "site": "Diario Textual",
+    "url": "https://diariotextual.com/inicio/index.php/2026/12/25/veinte-anos-de-la-inauguracion-de-la-villa-casa-de-piedra-entre-las-nuevas-obras-y-las-complicaciones-por-el-estado-de-las-rutas/",
+    "title": null,
     "attempts": 0
   }
 ]
