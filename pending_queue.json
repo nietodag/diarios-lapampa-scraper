@@ -3,7 +3,7 @@
     "site": "El Diario de La Pampa",
     "url": "https://www.eldiariodelapampa.com.ar/la-pampa/80840/victor-purreta-sumo-su-quinta-condena-ahora-por-trafico-de-drogas-en-la-u-4",
     "title": "Victor Purreta sum&oacute; su quinta condena ahora por tr&aacute;fico de drogas en la U-4",
-    "attempts": 14
+    "attempts": 15
   },
   {
     "site": "El Diario de La Pampa",
@@ -70916,6 +70916,18 @@
   {
     "site": "Radio Kermes",
     "url": "https://www.radiokermes.com/opinion/32682-ravier-y-berhongaray-en-una-guerra-de-encuestas-para-ver-quien-manda-en-la-oposicion",
+    "title": null,
+    "attempts": 0
+  },
+  {
+    "site": "LetraP",
+    "url": "https://www.letrap.com.ar/politica/daniel-passerini-2027-un-pleno-la-reeleccion-martin-llaryora-y-asegurar-el-pase-mando-la-capital-n5429267",
+    "title": null,
+    "attempts": 0
+  },
+  {
+    "site": "Radio Kermes",
+    "url": "https://www.radiokermes.com/noticias/32684-tres-ofertas-para-la-red-cloacal-del-barrio-lowo-che-de-toay",
     "title": null,
     "attempts": 0
   }
