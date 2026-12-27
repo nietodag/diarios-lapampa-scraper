@@ -3,7 +3,7 @@
     "site": "El Diario de La Pampa",
     "url": "https://www.eldiariodelapampa.com.ar/la-pampa/80840/victor-purreta-sumo-su-quinta-condena-ahora-por-trafico-de-drogas-en-la-u-4",
     "title": "Victor Purreta sum&oacute; su quinta condena ahora por tr&aacute;fico de drogas en la U-4",
-    "attempts": 18
+    "attempts": 19
   },
   {
     "site": "El Diario de La Pampa",
@@ -71426,6 +71426,30 @@
   {
     "site": "Diario Textual",
     "url": "https://diariotextual.com/inicio/index.php/2026/12/26/vacas-y-girasol-lideres-las-exportaciones-pampeanas-crecieron-un-17-en-el-tercer-trimestre-de-2026/",
+    "title": null,
+    "attempts": 0
+  },
+  {
+    "site": "La Arena",
+    "url": "https://www.laarena.com.ar/el-pais/temporal-en-salta-y-tucuman-130-mm-de-lluvia-cortes-de-luz-y-rutas-20261226210100",
+    "title": null,
+    "attempts": 0
+  },
+  {
+    "site": "Plan B Noticias",
+    "url": "https://www.planbnoticias.com.ar/index.php/2026/12/26/operativo-policial-en-cordoba-detuvieron-a-un-ex-deportista-olimpico/",
+    "title": "Operativo policial en Córdoba: Detuvieron a un ex deportista olímpico",
+    "attempts": 0
+  },
+  {
+    "site": "Plan B Noticias",
+    "url": "https://www.planbnoticias.com.ar/index.php/2026/12/26/tercer-trimestre-del-2026-las-exportaciones-pampeanas-crecieron-un-17/",
+    "title": "Tercer trimestre del 2026: Las exportaciones pampeanas crecieron un 17%",
+    "attempts": 0
+  },
+  {
+    "site": "Radio Kermes",
+    "url": "https://www.radiokermes.com/noticias/32688-crecieron-las-exportaciones-pampeanas-en-el-tercer-trimestre",
     "title": null,
     "attempts": 0
   }
