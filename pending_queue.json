@@ -3,7 +3,7 @@
     "site": "En Boca de Todos HD",
     "url": "https://www.enbocadetodoshd.com.ar/nacionales/2026/9/27/el-duro-comunicado-de-alpine-tras-el-error-de-colapinto-en-baku-117221.html",
     "title": null,
-    "attempts": 4
+    "attempts": 5
   },
   {
     "site": "En Boca de Todos HD",
@@ -71840,6 +71840,48 @@
   {
     "site": "Radio Kermes",
     "url": "https://www.radiokermes.com/noticias/32692-di-napoli-se-instala-como-candidato-ahora-en-santa-isabel",
+    "title": null,
+    "attempts": 0
+  },
+  {
+    "site": "Pampa Diario",
+    "url": "https://www.pampadiario.com/single-post.php?id=84213",
+    "title": null,
+    "attempts": 0
+  },
+  {
+    "site": "El Diario de La Pampa",
+    "url": "https://www.eldiariodelapampa.com.ar/deportes/85110/la-ultima-funcion-de-alejandro-morettini",
+    "title": null,
+    "attempts": 0
+  },
+  {
+    "site": "El Diario de La Pampa",
+    "url": "https://www.eldiariodelapampa.com.ar/deportes/85112/all-boys-recibio-su-regalo-mas-esperado",
+    "title": null,
+    "attempts": 0
+  },
+  {
+    "site": "El Diario de La Pampa",
+    "url": "https://www.eldiariodelapampa.com.ar/deportes/85115/el-nuevo-reglamento-en-la-mira-de-todos",
+    "title": null,
+    "attempts": 0
+  },
+  {
+    "site": "El Diario de La Pampa",
+    "url": "https://www.eldiariodelapampa.com.ar/linea-abierta/85113/mensajes-28-12-2026",
+    "title": null,
+    "attempts": 0
+  },
+  {
+    "site": "Diario Textual",
+    "url": "https://diariotextual.com/inicio/index.php/2026/12/27/el-supernino-no-da-tregua-mas-de-18-000-afectados-por-las-inundaciones-y-la-emergencia-avanza-hacia-el-sur/",
+    "title": null,
+    "attempts": 0
+  },
+  {
+    "site": "Radio Kermes",
+    "url": "https://www.radiokermes.com/noticias/32693-la-inundacion-no-da-tregua-mas-de-18-000-personas-evacuadas",
     "title": null,
     "attempts": 0
   }
