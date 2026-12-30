@@ -3,7 +3,7 @@
     "site": "En Boca de Todos HD",
     "url": "https://www.enbocadetodoshd.com.ar/nacionales/2026/9/27/el-duro-comunicado-de-alpine-tras-el-error-de-colapinto-en-baku-117221.html",
     "title": null,
-    "attempts": 11
+    "attempts": 12
   },
   {
     "site": "En Boca de Todos HD",
@@ -73173,6 +73173,48 @@
     "site": "Radio Kermes",
     "url": "https://www.radiokermes.com/noticias/32730-los-montes-de-oca-blanquearon-su-respaldo-a-di-napoli",
     "title": null,
+    "attempts": 0
+  },
+  {
+    "site": "Pampa Diario",
+    "url": "https://www.pampadiario.com/single-post.php?id=84241",
+    "title": null,
+    "attempts": 0
+  },
+  {
+    "site": "Pampa Diario",
+    "url": "https://www.pampadiario.com/single-post.php?id=84242",
+    "title": null,
+    "attempts": 0
+  },
+  {
+    "site": "Pampa Diario",
+    "url": "https://www.pampadiario.com/single-post.php?id=84243",
+    "title": null,
+    "attempts": 0
+  },
+  {
+    "site": "LetraP",
+    "url": "https://www.letrap.com.ar/trump-y-el-lobby-que-anima-la-agresion-cuba-n5429371",
+    "title": null,
+    "attempts": 0
+  },
+  {
+    "site": "El Diario de La Pampa",
+    "url": "https://www.eldiariodelapampa.com.ar/linea-abierta/85200/mensajes-30-12-2026",
+    "title": null,
+    "attempts": 0
+  },
+  {
+    "site": "Plan B Noticias",
+    "url": "https://www.planbnoticias.com.ar/index.php/2026/12/30/cordoba-memorizo-1-250-digitos-de-pi-y-establecio-un-nuevo-record-nacional/",
+    "title": "Córdoba: memorizó 1.250 dígitos de Pi y estableció un nuevo récord nacional",
+    "attempts": 0
+  },
+  {
+    "site": "Plan B Noticias",
+    "url": "https://www.planbnoticias.com.ar/index.php/2026/12/30/milei-dio-su-mas-ferviente-apoyo-al-ataque-de-los-estados-unidos-contra-cuba/",
+    "title": "Milei dio su “más ferviente apoyo” al ataque de los Estados Unidos contra Cuba",
     "attempts": 0
   }
 ]
