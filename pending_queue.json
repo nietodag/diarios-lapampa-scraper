@@ -3,7 +3,7 @@
     "site": "En Boca de Todos HD",
     "url": "https://www.enbocadetodoshd.com.ar/nacionales/2026/9/27/el-duro-comunicado-de-alpine-tras-el-error-de-colapinto-en-baku-117221.html",
     "title": null,
-    "attempts": 15
+    "attempts": 16
   },
   {
     "site": "En Boca de Todos HD",
@@ -73772,6 +73772,18 @@
   {
     "site": "Diario Textual",
     "url": "https://diariotextual.com/inicio/index.php/2026/12/30/presidente-de-cuba-califico-al-gobierno-de-milei-como-lacayo-de-estados-unidos/",
+    "title": null,
+    "attempts": 0
+  },
+  {
+    "site": "Pampa Diario",
+    "url": "https://www.pampadiario.com/single-post.php?id=84253",
+    "title": null,
+    "attempts": 0
+  },
+  {
+    "site": "Pampa Diario",
+    "url": "https://www.pampadiario.com/single-post.php?id=84255",
     "title": null,
     "attempts": 0
   }
