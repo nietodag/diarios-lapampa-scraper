@@ -3,7 +3,7 @@
     "site": "La Arena",
     "url": "https://www.laarena.com.ar/deportes/el-duro-comunicado-de-alpine-tras-el-error-de-colapinto-en-baku-202692714560",
     "title": "El duro comunicado de Alpine tras el error de Colapinto en Bakú",
-    "attempts": 3
+    "attempts": 4
   },
   {
     "site": "La Arena",
@@ -74642,6 +74642,48 @@
   {
     "site": "Radio Kermes",
     "url": "https://www.radiokermes.com/noticias/32743-santa-rosa-la-planta-de-asfalto-municipal-suma-cuadrillas-y-trabajara-doble-turno",
+    "title": null,
+    "attempts": 0
+  },
+  {
+    "site": "Pampa Diario",
+    "url": "https://www.pampadiario.com/single-post.php?id=84273",
+    "title": null,
+    "attempts": 0
+  },
+  {
+    "site": "LetraP",
+    "url": "https://www.letrap.com.ar/politica/elecciones-2027-asi-vamos-contarte-voto-voto-la-pelea-el-poder-n5429358",
+    "title": null,
+    "attempts": 0
+  },
+  {
+    "site": "El Diario de La Pampa",
+    "url": "https://www.eldiariodelapampa.com.ar/deportes/85312/kapustin-en-daireaux",
+    "title": null,
+    "attempts": 0
+  },
+  {
+    "site": "El Diario de La Pampa",
+    "url": "https://www.eldiariodelapampa.com.ar/deportes/85313/visita-de-lujo-al-gimnasio-el-maestro",
+    "title": null,
+    "attempts": 0
+  },
+  {
+    "site": "El Diario de La Pampa",
+    "url": "https://www.eldiariodelapampa.com.ar/deportes/85314/el-tuco-leguizamon-llega-a-sarmiento",
+    "title": null,
+    "attempts": 0
+  },
+  {
+    "site": "El Diario de La Pampa",
+    "url": "https://www.eldiariodelapampa.com.ar/deportes/85315/axel-musarella-otro-refuerzo-de-lujo-para-all-boys",
+    "title": null,
+    "attempts": 0
+  },
+  {
+    "site": "Diario Textual",
+    "url": "https://diariotextual.com/inicio/index.php/2027/01/01/estados-unidos-e-israel-reanudaron-los-ataques-contra-iran-y-teheran-lanzo-misiles-como-respuesta/",
     "title": null,
     "attempts": 0
   }
